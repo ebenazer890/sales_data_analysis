@@ -77,8 +77,3 @@ st.divider()
 st.subheader("📄 Dataset Preview")
 
 st.dataframe(df.head(10))
-
-
-
-
-
